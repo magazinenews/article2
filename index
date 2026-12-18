@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2번용</title>
+
+    <!-- GA4 직접 연결 태그 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4SWWKQ316W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-4SWWKQ316W');
+    </script>
+
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Malgun Gothic", sans-serif;
+            line-height: 1.75;
+            color: #222;
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #fff;
+        }
+        article p {
+            margin-bottom: 1.4em;
+            font-size: 1.05rem;
+        }
+    </style>
+</head>
+<body>
+
+    <article>
+        <p>2번용</p>
+    </article>
+
+    <!-- GA4로 koen_1 이벤트 및 라벨 전송 -->
+    <script>
+      window.addEventListener('load', function() {
+        gtag('event', 'article_koen_1', {
+          'send_to': 'G-4SWWKQ316W',
+          'event_category': 'conversion',
+          'event_label': 'article_koen_1'
+        });
+      });
+    </script>
+
+</body>
+</html>
